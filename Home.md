@@ -3,4 +3,4 @@
 # Table of Contents
 
 * Core Classes
-    * [Changing the Core Models](Changing the Core Models)
+    * [[Changing the Core Models|Changing the Core Models]]
