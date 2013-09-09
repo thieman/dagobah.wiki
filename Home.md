@@ -1,4 +1,4 @@
-<img src="http://i.imgur.com/EdzeW7D.gif" height=200></img>
+<img src="http://i.imgur.com/EdzeW7D.gif" height=150></img>
 
 ## Using Dagobah
 
