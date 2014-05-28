@@ -4,7 +4,7 @@ Thanks to recent changes, Dagobah can now execute commands on remote machines th
 
 ### Edit your SSH config
 
-The underlying library [paramiko](https://github.com/paramiko/paramiko) uses the standard OpenSSH config to manage hosts. The config is typically located at `~/.ssh/config` for the user that `dagobahd` runs as. In many cases this file won't exist unless you've made one before.
+The underlying library [paramiko](https://github.com/paramiko/paramiko) uses the standard OpenSSH config to manage hosts. The config is typically located at `~/.ssh/config` for the user that `dagobahd` runs as. In many cases this file won't exist unless you've made one before. **NOTE: ** Our use of the ssh config does not support wildcard domains, so please list one config section per host (an example of one is shown below).
 
 For dagobah, entries only need 3 pieces of info: Host name, user, and the SSH key. An example config looks like this:
 
@@ -29,12 +29,6 @@ But now, you only need
 And it should work!
 
 If you want to learn more about ssh configs, you can read more [here](http://nerderati.com/2011/03/simplify-your-life-with-an-ssh-config-file/)
-
-### Adding your host in Dagobah
-
-Go to the Dagobah settings page. At time of writing, the only purpose this page has is to add remote hosts. Enter the name you used for the "server_nickname" in the above example, and add click "Add Host".
-
-(images)
 
 ### Try to Create a task on a remote machine
 
