@@ -1,5 +1,3 @@
-PENDING MERGE: https://github.com/thieman/dagobah/pull/87
-
 Thanks to recent changes, Dagobah can now execute commands on remote machines that you have SSH access to, without installing anything on the remote machines! The process to set up is pretty simple.
 
 ### Edit your SSH config
