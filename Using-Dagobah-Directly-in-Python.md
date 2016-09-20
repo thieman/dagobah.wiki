@@ -36,6 +36,13 @@ while True:
 	  sleep(1)
 ```
 
+Alternatively, one can immediately start the job.
+
+```
+my_job.start()
+```
+
+
 ### Using Backends in Python
 
 Backends can be used directly in Python by passing a Backend instance to the Dagobah constructor. Please see the [Backend directory](https://github.com/tthieman/dagobah/tree/master/dagobah/backend) for details.
